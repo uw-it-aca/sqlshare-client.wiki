@@ -15,7 +15,7 @@ There is some configuration you'll need to do to get started:
 >
 > The Redirect URIs can be empty.
 
-* Create a credentials file on the computer you'll be running the scripts.  This should be a file named .sqlshare-rest-credentials.conf in your home directory.
+* Create a credentials file on the computer you'll be running the scripts.  This should be a file named `.sqlshare-rest-credentials.conf` in your home directory.
 
 The file should look like this:
 
